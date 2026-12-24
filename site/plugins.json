@@ -10,6 +10,17 @@
       "repoId": 1495713984,
       "releases": [
         {
+          "version": "2.6.0",
+          "assetEditorVersion": "0.81.0",
+          "entryAssembly": "Editors.AssetEditorMCP.dll",
+          "dependsOn": [],
+          "published": "2026-12-24",
+          "downloadUrl": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-AssetEditorMCP/releases/download/v2.6.0/asset-editor-mcp-2.6.0.zip",
+          "size": 1417451,
+          "sha256": "f712dd6759174e4bd851061d7dc325e09de4bd687d12594a0b6f2717c749c239",
+          "commit": "7ad7051cf39b32c2952b8705ba0ff11e5f37f79e"
+        },
+        {
           "version": "2.5.0",
           "assetEditorVersion": "0.81.0",
           "entryAssembly": "Editors.AssetEditorMCP.dll",
@@ -19,6 +30,17 @@
           "size": 1395985,
           "sha256": "17a6197b29770cb8738301797e686165a14858156c79c521e372512d9fe0590c",
           "commit": "cbd53d6eb3456b19ffa5850f0a90d46fde28db97"
+        },
+        {
+          "version": "2.4.0",
+          "assetEditorVersion": "0.81.0",
+          "entryAssembly": "Editors.AssetEditorMCP.dll",
+          "dependsOn": [],
+          "published": "2026-12-24",
+          "downloadUrl": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-AssetEditorMCP/releases/download/v2.4.0/asset-editor-mcp-2.4.0.zip",
+          "size": 1339627,
+          "sha256": "adcb9d0aa28fa487c754eb8d2b6fd4bce2c06fe5ee747170bf1d245cc2bb19c0",
+          "commit": "d649e355e53f7908478f02a5d1138e7f303064be"
         },
         {
           "version": "2.0.1",
@@ -140,10 +162,21 @@
       "id": "git-manager",
       "name": "Git Manager",
       "author": "Szy-Cathay",
-      "description": "Manage local Git changes, commits, branches and merges in folder projects. With your approval, use WinGet online to install Git or open the official Git download page in your browser.",
+      "description": "Manage local Git projects and Git LFS. On request, connect to GitHub.com to sign in, check an account, create or clone repositories, fetch, pull, push reviewed commits or download LFS assets. With approval, install Git or GitHub CLI via WinGet or open their official download pages.",
       "repo": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-GitManager",
       "repoId": 1508398967,
       "releases": [
+        {
+          "version": "0.6.1",
+          "assetEditorVersion": "0.81.0",
+          "entryAssembly": "Editors.GitManager.dll",
+          "dependsOn": [],
+          "published": "2026-12-24",
+          "downloadUrl": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-GitManager/releases/download/v0.6.1/git-manager-0.6.1.zip",
+          "size": 257051,
+          "sha256": "118a2ddfafe7854c24f53620b69013e6fe1786882fd3e4b2be99886ea88860e0",
+          "commit": "0d3696c3ef04a2f06340f315405a7244232e0ead"
+        },
         {
           "version": "0.3.5",
           "assetEditorVersion": "0.81.0",
