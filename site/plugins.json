@@ -10,6 +10,17 @@
       "repoId": 1495713984,
       "releases": [
         {
+          "version": "2.5.0",
+          "assetEditorVersion": "0.81.0",
+          "entryAssembly": "Editors.AssetEditorMCP.dll",
+          "dependsOn": [],
+          "published": "2026-12-24",
+          "downloadUrl": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-AssetEditorMCP/releases/download/v2.5.0/asset-editor-mcp-2.5.0.zip",
+          "size": 1395985,
+          "sha256": "17a6197b29770cb8738301797e686165a14858156c79c521e372512d9fe0590c",
+          "commit": "cbd53d6eb3456b19ffa5850f0a90d46fde28db97"
+        },
+        {
           "version": "2.0.1",
           "assetEditorVersion": "0.80.0",
           "entryAssembly": "Editors.AssetEditorMCP.dll",
