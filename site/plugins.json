@@ -75,6 +75,17 @@
       "repoId": 1488257822,
       "releases": [
         {
+          "version": "1.0.2",
+          "assetEditorVersion": "0.80.0",
+          "entryAssembly": "BetterUI.dll",
+          "dependsOn": [],
+          "published": "2026-12-27",
+          "downloadUrl": "https://github.com/Szy-Cathay/TheAssetEditor-Plugin-BetterUI/releases/download/v1.0.2/better-ui-1.0.2.zip",
+          "size": 411789,
+          "sha256": "62a7dc688b0a501400211b8c8d8ca01ac4c191fc3f559a66b57b79b67f446ddb",
+          "commit": "6f21da46aaee28955389c58bbebc839a38e5b2cb"
+        },
+        {
           "version": "1.0.1",
           "assetEditorVersion": "0.80.0",
           "entryAssembly": "BetterUI.dll",
